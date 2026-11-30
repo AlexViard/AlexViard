@@ -40,7 +40,7 @@ TypeScript · React · Vite · Node.js · Fastify · Prisma · PHP/Symfony · Po
 
 ## En dehors du code
 
-🎮 Joueur semi-pro de Call of Duty · 🎙️ Fan des podcasts de Benjamin Code et Grafikart · 🕷️ Toujours terrifié par les araignées
+🎮 Ancien joueur semi-pro de Call of Duty · 🎙️ Fan des podcasts de Benjamin Code et Grafikart · 🕷️ Toujours terrifié par les araignées
 
 ## Me contacter
 
