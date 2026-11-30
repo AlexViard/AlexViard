@@ -47,4 +47,4 @@ JavaScript · TypeScript · React · Chakra UI · Vite · Node.js · Fastify · 
 
 ## Me contacter
 
-[LinkedIn](https://www.linkedin.com/in/alex-viard) · [Malt](https://www.malt.fr/profile/alexviard)
+[Site](https://alexviard.github.io) · [LinkedIn](https://www.linkedin.com/in/alex-viard) · [Malt](https://www.malt.fr/profile/alexviard)
