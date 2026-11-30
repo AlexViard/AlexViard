@@ -38,7 +38,7 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 
 ## Stack
 
-TypeScript · React · Vite · Node.js · Fastify · Prisma · PHP/Symfony · PostgreSQL · Cassandra · Docker · Playwright · Claude Code
+JavaScript · TypeScript · React · Chakra UI · Vite · Node.js · Fastify · Prisma · PHP/Symfony · PostgreSQL · Cassandra · Docker · Playwright · Git · GitHub · Claude Code
 
 ## En dehors du code
 
