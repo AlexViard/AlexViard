@@ -16,7 +16,8 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 - Des modules clés du dashboard de supervision : sauvegarde Microsoft 365, déploiement de logiciels, rapports personnalisables, bibliothèque de scripts
 - Le front de [Brain](https://www.rgsystem.septeo.com/plateforme-rmm/ia-brain), l'IA agentique de RG System Suite : chat temps réel en WebSocket, crédits, saisie vocale
 - Une suite de tests e2e Playwright : 50 scénarios Gherkin, 36 specs techniques, API simulée et test de contrat contre le staging
-- Des fonctionnalités back en PHP/Symfony : applications custom via ProGet, Windows Update, sécurité SSO, API paginées par curseur
+- Des fonctionnalités de bout en bout, front React et back PHP/Symfony : applications custom via ProGet, Windows Update sur les agents, journal d'audit des sessions, page Utilisateurs refondue (scroll infini sur API paginée par curseur)
+- Le parcours de souscription complet d'Easy Remote : offres, paiement Stripe, limites du plan
 - Près de 1 000 pull requests mergées, 2e contributeur historique du dashboard
 
 **VET e-Card** · freelance · 2025 → aujourd'hui
