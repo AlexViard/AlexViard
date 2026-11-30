@@ -14,7 +14,7 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 - Le design system React du produit (Storybook, tests) et ses hooks SWR partagés
 - Easy Remote, un nouveau produit SaaS de prise en main à distance, dont j'ai construit le front de zéro : JWT, 2FA, SSO, multi-utilisateurs et droits, abonnement Stripe (Vite, React, TypeScript)
 - Des modules clés du dashboard de supervision : sauvegarde Microsoft 365, déploiement de logiciels, rapports personnalisables, bibliothèque de scripts
-- Le front d'un assistant IA intégré au produit : chat temps réel en WebSocket, crédits, saisie vocale
+- Le front de [Brain](https://www.rgsystem.septeo.com/plateforme-rmm/ia-brain), l'IA agentique de RG System Suite : chat temps réel en WebSocket, crédits, saisie vocale
 - Une suite de tests e2e Playwright : 50 scénarios Gherkin, 36 specs techniques, API simulée et test de contrat contre le staging
 - Des fonctionnalités back en PHP/Symfony : applications custom via ProGet, Windows Update, sécurité SSO, API paginées par curseur
 - Près de 1 000 pull requests mergées, 2e contributeur historique du dashboard
