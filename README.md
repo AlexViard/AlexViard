@@ -1,4 +1,8 @@
-# Alex Viard
+![Bannière](assets/header.png)
+
+# Hey, moi c'est Alex 👋
+
+<img align="right" src="assets/rick-and-morty.gif" width="35%" alt="Rick et Morty" />
 
 **Développeur Fullstack · AI Engineer** — Montpellier · Full remote
 
@@ -33,6 +37,10 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 ## Stack
 
 TypeScript · React · Vite · Node.js · Fastify · Prisma · PHP/Symfony · PostgreSQL · Cassandra · Docker · Claude Code
+
+## En dehors du code
+
+🎮 Joueur semi-pro de Call of Duty · 🎙️ Fan des podcasts de Benjamin Code et Grafikart · 🕷️ Toujours terrifié par les araignées
 
 ## Me contacter
 
