@@ -36,15 +36,16 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 - Claude Code au quotidien, avec des skills, des sous-agents et des hooks adaptés à chaque projet
 - Un workflow outillé sur tout le cycle : story → branche → implémentation → revue → procédures de test
 - Contributeur de la marketplace interne de plugins Claude Code de mon équipe
+- Auteur d'une [marketplace publique](https://github.com/AlexViard/homelab-plugins) construite de zéro : plugins testés comme du code, avec tests unitaires des hooks et evals de déclenchement des skills en CI
 - Je garde la main sur l'architecture, la revue et la qualité ; les agents accélèrent l'exécution
 
 ## Stack
 
-JavaScript · TypeScript · React · Chakra UI · Vite · Node.js · Fastify · Prisma · PHP/Symfony · PostgreSQL · Cassandra · Docker · Playwright · Git · GitHub · Claude Code
+JavaScript · TypeScript · React · Chakra UI · Vite · Node.js · Fastify · Prisma · PHP/Symfony · PostgreSQL · Cassandra · Docker · Traefik · Playwright · Git · GitHub Actions · Claude Code
 
 ## En dehors du code
 
-🎮 Ancien joueur semi-pro de Call of Duty · 🎙️ Fan des podcasts de Benjamin Code et Grafikart · 🕷️ Toujours terrifié par les araignées
+🎮 Ancien joueur semi-pro de Call of Duty · 🏠 Homelab en construction (réseau maison, NAS, streaming) · 🎙️ Fan des podcasts de Benjamin Code et Grafikart · 🕷️ Toujours terrifié par les araignées
 
 ## Me contacter
 
