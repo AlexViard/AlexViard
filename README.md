@@ -29,6 +29,7 @@ Depuis 5 ans, je développe un SaaS B2B de supervision informatique et je livre 
 | --- | --- | --- |
 | [**Calpino**](https://github.com/AlexViard/Calpino) | Générateur de plan de pose pour carrelage et parquet : moteur de calepinage 2D testé, rendu 3D, PWA utilisable sur le chantier | TypeScript · React · Three.js · Vitest |
 | [**Streamly**](https://github.com/AlexViard/Streamly) | Client vidéo pour TV LG (webOS), pensé pour la vitesse : listes virtualisées pilotées à la télécommande, cache stale-while-revalidate | React · Vite · IndexedDB |
+| [**homelab-plugins**](https://github.com/AlexViard/homelab-plugins) | Marketplace de plugins Claude Code pour le self-hosting : audit réseau, stacks Docker sur NAS, sauvegardes et santé des disques. Skills, agents, hooks de sécurité testés et evals de déclenchement en CI | Claude Code · Python · Docker · GitHub Actions |
 
 ## Comment je travaille avec l'IA
 
